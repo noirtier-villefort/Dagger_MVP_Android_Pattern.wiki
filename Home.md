@@ -1,6 +1,6 @@
 # Welcome to the Dagger_MVP_Android_Pattern wiki!
 ## _Project that use Dagger DI and MVP pattern for Android._
-![attractive picture :Р](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwallhere.com%2Fen%2Fwallpaper%2F1390201&psig=AOvVaw1E4oBd3TuufDJDqa_yAvld&ust=1675197850049000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPDJ2biU8PwCFQAAAAAdAAAAABAE)
+![attractive picture :Р](https://c.wallhere.com/photos/66/18/artwork_digital_art_cyberpunk_ass-1390201.jpg!d)
 
 ## Explanation
 ### package mvp:
